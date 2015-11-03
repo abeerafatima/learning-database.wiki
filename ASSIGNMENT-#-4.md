@@ -53,37 +53,35 @@ In MySQL there are three main types : text, number, and Date/Time types.
 **Data type	              Description**
 
 
-CHAR(size)	Holds a fixed length string (can contain letters, numbers, and special characters). The fixed size is specified in parenthesis. Can store up to 255 characters.
+CHAR(size)	
 
 
-VARCHAR(size)	Holds a variable length string (can contain letters, numbers, and special characters). The maximum size is specified in parenthesis. Can store up to 255 characters. Note: If you put a greater value than 255 it will be converted to a TEXT type.
+VARCHAR(size)	
 
 
-TINYTEXT	Holds a string with a maximum length of 255 characters.
+TINYTYPE
 
 
-TEXT	Holds a string with a maximum length of 65,535 characters.
+TEXT	
 
 
-BLOB	For BLOBs (Binary Large OBjects). Holds up to 65,535 bytes of data.
+BLOB
 
 
-MEDIUMTEXT	Holds a string with a maximum length of 16,777,215 characters.
+MEDIUMTEXT	
 
 
-MEDIUMBLOB	For BLOBs (Binary Large OBjects). Holds up to 16,777,215 bytes of data.
+MEDIUMBLOB	
 
 
-LONGTEXT	Holds a string with a maximum length of 4,294,967,295 characters.
+LONGTEXT	
 
 
-LONGBLOB	For BLOBs (Binary Large OBjects). Holds up to 4,294,967,295 bytes of data.
+LONGBLOB	
 
 
-ENUM(x,y,z,etc.)	Let you enter a list of possible values. You can list up to 65535 values in an ENUM list. If a value is inserted that is not in the list, a blank value will be inserted.
-Note: The values are sorted in the order you enter them.
+ENUM(x,y,z,etc.)	
 
-You enter the possible values in this format: ENUM('X','Y','Z')
 
 
 ## Number types:
