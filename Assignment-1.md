@@ -1,5 +1,8 @@
 ##Q1: What is data?
-                   Data is facts or information used usually to calculate,analyze or plane something.Data is collected and analyzed to create information suitable for making decisions.Data,information,knowledge and wisdom are closely related concepts.
+                   Data is facts or information used usually to calculate,analyze or plane something.
+
+Data is collected and analyzed to create information suitable for making decisions.
+Data,information,knowledge and wisdom are closely related concepts.
 
 ##Q2: what is database?
                         A database is a collection of information organization to provide efficient,retrieval.The collected information could be in any number or formates(electronic,printed,graphics,audio,statistical,combinations).There are physical and electronic database.
